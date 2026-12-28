@@ -1,0 +1,10 @@
+{
+  "name": "token-risk-node",
+  "main": "index.js",
+  "compatibility_date": "2026-01-01",
+  "vars": {
+    "WALLET_ADDRESS": "0x0fE24caAF820809dD740eb0a8939289D976921b3",
+    "PRICE_USDC": "0.01",
+    "FACILITATOR_URL": "https://facilitator.payai.network"
+  }
+}
